@@ -8,9 +8,9 @@
 #           EK -> EKC, EKD     (clean vs. dirty)
 #                 EKC -> EC, KC (raw energy vs. energy spec. capital)
 #                 EKD -> EKD1, EKD2, EKD3 (1: oil, 2: gas, 3: coal)
-#                        EDK1 -> ED1, KD1 (raw energy vs. energy spec. capital)
-#                        EDK2 -> ED2, KD2 (raw energy vs. energy spec. capital)
-#                        EDK3 -> ED3, KD3 (raw energy vs. energy spec. capital)
+#                        EKD1 -> ED1, KD1 (raw energy vs. energy spec. capital)
+#                        EKD2 -> ED2, KD2 (raw energy vs. energy spec. capital)
+#                        EKD3 -> ED3, KD3 (raw energy vs. energy spec. capital)
 #
 # Philip Schuster, April 2025
 ##############################
@@ -146,9 +146,7 @@ calib:
   incshareEKD3 := incshareEKD*shareEKD3_in_EKD
 
   L_target   := VA_target*incshareL/pL_target
-  K_target   := VA_target*incshareK/pK0
   KR_target  := VA_target*incshareKR/pKR0
-  EK_target  := VA_target*incshareEK/pEK0
 
   @FOR(@s = C, D1, D2, D3)
 

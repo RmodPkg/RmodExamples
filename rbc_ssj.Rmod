@@ -1,6 +1,6 @@
 ##############################
 # An RBC model
-# - replication of rbc.ipynp from sequence-jacobian
+# - replication of rbc.ipynb from sequence-jacobian
 #   https://github.com/shade-econ/sequence-jacobian (Auclert et al. 2021)
 #
 # Philip Schuster, April 2025

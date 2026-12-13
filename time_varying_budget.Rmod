@@ -10,7 +10,7 @@
 
 # tt = 0 : (ttfirst - 1)         => DG is constant at anchor value
 # tt = ttfirst : (ttsecond - 1)  => DG floats freely
-# tt = ttsecond : (ttthird - 1)  => DG is adjusts linearly back to anchor value
+# tt = ttsecond : (ttthird - 1)  => DG adjusts linearly back to anchor value
 # tt = ttthird : tend            => DG is constant at anchor value
 
 model:
