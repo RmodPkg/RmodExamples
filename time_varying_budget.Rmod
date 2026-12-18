@@ -4,8 +4,6 @@
 # Philip Schuster, August 2026
 ##############################
 
-# testing tt-condition
-
 # end of period timing: PB[tt] = DG[tt] - (1+r[tt]) * DG[tt-1]
 
 # tt = 0 : (ttfirst - 1)         => DG is constant at anchor value
